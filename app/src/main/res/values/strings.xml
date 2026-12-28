@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">YouTube Search</string>
+    <string name="search_hint">Search YouTube</string>
+    <string name="search">Search</string>
+    <string name="thumbnail">Video thumbnail</string>
+    <string name="start_message">Type something to search</string>
+    <string name="error_empty">Please enter a search term</string>
+    <string name="error_network">Network error. Check your internet connection.</string>
+    <string name="error_no_results">No results found</string>
+    <string name="error_key">Invalid or missing API key</string>
+    <string name="error_quota">Daily API quota exceeded. Try again later.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="error_open">No app can open this video</string>
+    <string-array name="orders">
+        <item>Relevance</item>
+        <item>Newest</item>
+        <item>Views</item>
+        <item>Rating</item>
+    </string-array>
+    <string-array name="durations">
+        <item>Any length</item>
+        <item>Under 4 min</item>
+        <item>4-20 min</item>
+        <item>Over 20 min</item>
+    </string-array>
+    <string-array name="dates">
+        <item>Any time</item>
+        <item>Last 24h</item>
+        <item>Last week</item>
+        <item>Last month</item>
+        <item>Last year</item>
+    </string-array>
+</resources>
